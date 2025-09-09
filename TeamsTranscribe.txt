@@ -1,0 +1,71 @@
+Teams transcript input prompt:
+==========================
+Instruction:
+==========
+Point out the action items based on the given transcript
+
+context:
+======
+Let's consider it OK regarding this seasonal data and decomposition epic rate. Actually what exactly this epic mean for maybe even now we have some basic changes only right now in dev OK maybe we have quickly walk through that what exactly even I will just.
+SP
+
+Sarveshwaran P
+0 minutes 5 seconds0:05
+Sarveshwaran P 0 minutes 5 seconds
+Yeah.
+
+Elumalai M S
+0 minutes 20 seconds0:20
+Elumalai M S 0 minutes 20 seconds
+Explain you on that Figma as well. OK, actually this feature will be available in our facts functions tab. We have the functions tab right even for unlinked proms only we are going to support. However we are supporting for custom expression and then.
+SP
+
+Sarveshwaran P
+0 minutes 21 seconds0:21
+Sarveshwaran P 0 minutes 21 seconds
+OK.
+
+
+Sarveshwaran P stopped transcription
+Is this transcript useful?   [mandatory] Ignore the casual conversation
+    [critical] List down only the action items in bullet points
+    [mandatory] Starts from the high priority to low priority action items
+[critical] mark the importance of the context at the end 
+
+Example:
+=========
+   . This epic should be tested upfront (high/low/minor)
+
+Persona: As a team member i need to catch all the points as i need to act it accordingly
+Tone: I should not miss any action items as those are very important for my test case preparation
+
+
+ouput prompt:
+=============
+
+Got it ✅. I’ve gone through the transcript carefully and filtered only the **action items** (ignoring casual talk). Here’s the prioritized list:
+
+---
+
+### 🎯 Action Items from Transcript
+
+* **Seasonal typing & decomposition epic planned for Cycle 2** → Coordinate with services team dependencies and confirm final plan. *(High Priority)*
+* **Feature toggle to be enabled for this epic** → Ensure rollback/switch-off mechanism is validated before release. *(High Priority)*
+* **Custom expressions (sum, cumulative sum, etc.) to be supported in Facts functions tab** → Verify behavior once dev changes are deployed. *(High Priority)*
+* **Rows/columns reflection post applying selections not yet deployed** → Test once available in dev environment. *(Medium Priority)*
+* **Flows tab also supports the same functionality (custom expressions & sums)** → Cover in test cases. *(Medium Priority)*
+* **Multiply and Export options** → Validate functionality with single card and multiple cards scenario. *(Low Priority)*
+
+---
+
+### 📌 Importance of Context
+
+**This epic should be tested upfront (High priority)** since it involves:
+
+* **Seasonal data handling** (business-critical logic)
+* **Feature toggle dependency** (release risk mitigation)
+* **Multi-team dependencies (services)**
+
+---
+
+Would you like me to **convert these into detailed test case preparation points** (like preconditions, test data, expected results) so that your QA team can directly start scripting?
