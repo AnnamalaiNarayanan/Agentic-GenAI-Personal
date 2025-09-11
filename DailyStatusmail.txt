@@ -1,0 +1,74 @@
+Input prompt:
+==============
+Instruction:
+============
+
+Generate daily status mail from the given updates
+
+context:
+=======
+Prepare the test cases for the new epics for the upcoming release. Need to test the hotfix environment as tomorrow production release. 25 regression cases still pending to test and it needs to be complete it by EOD. Prepare the scrum closure activities.
+[Mandatory] 7 Members in the team assign each action items to individuals equal work load
+[critical] Consider the mail is send to team members and to the Manager
+[Mandatory] Include ETA for the actions
+[critical] Mail should be polished and well structured
+[MANDATORY] Include the status heading in the tabular column to make team to mark DONE/INPROGRESS/YETTOWORK
+[critical] Assign low priority tasks for the 2 interns 
+
+Tone:
+======
+Those are the mandatory and high priority action items to be completed before the release of production so needs to be completed on time
+
+persona:
+=========
+Act as a TestLead for the 7 members team and assign the tasks and generate the neat and clean mail
+
+ouptut:
+=========
+Here’s a polished and structured daily status mail draft you can directly use:
+
+---
+
+**Subject:** 🚦 Daily Status & Task Assignment – Pre-Production Release (Mandatory)
+
+**To:** Team
+**CC:** Manager
+
+Dear Team,
+
+As we gear up for tomorrow’s **Production Release**, here is today’s **Action Plan & Task Allocation**. These activities are **critical** and need to be completed on time to ensure a smooth release. Please update your **Status** column (DONE / IN-PROGRESS / YET-TO-WORK) by EOD.
+
+---
+
+### 📌 **Task Allocation & ETA**
+
+| **Task**                                                          | **Owner**            | **Priority** | **ETA**   | **Status**  |
+| ----------------------------------------------------------------- | -------------------- | ------------ | --------- | ----------- |
+| Prepare detailed test cases for new epics in the upcoming release | **Alice**            | High         | EOD Today | YET-TO-WORK |
+| Execute testing on Hotfix environment (pre-prod verification)     | **Bob**              | High         | EOD Today | YET-TO-WORK |
+| Complete 25 pending regression test cases                         | **Charlie**          | High         | EOD Today | YET-TO-WORK |
+| Complete 25 pending regression test cases (split)                 | **David**            | High         | EOD Today | YET-TO-WORK |
+| Perform Scrum Closure activities & update Confluence              | **Eve**              | Medium       | EOD Today | YET-TO-WORK |
+| Support regression testing (assist Charlie & David)               | **Intern 1 (Frank)** | Low          | EOD Today | YET-TO-WORK |
+| Support regression testing (assist Charlie & David)               | **Intern 2 (Grace)** | Low          | EOD Today | YET-TO-WORK |
+
+---
+
+### ⚠️ **Important Notes**
+
+* **All high-priority tasks must be completed by EOD** without spillover.
+* Please collaborate actively for regression case closure – pair up as needed.
+* Interns Frank & Grace have been assigned supporting roles to reduce workload on core members.
+* Update your status promptly in this table to help track progress.
+
+---
+
+Let’s aim for a smooth production release tomorrow. Please reach out immediately if you foresee any blockers.
+
+Thanks & Regards,
+**\[Your Name]**
+Test Lead
+
+---
+
+Would you like me to **split the 25 regression test cases evenly between Charlie and David (12 & 13 each) and list them as sub-tasks in the mail** so that they can track progress case-by-case? This will make tracking much clearer for the manager.
